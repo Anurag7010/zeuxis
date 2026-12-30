@@ -1,0 +1,8 @@
+{
+  "name": "anurag-zeuxis",
+  "description": "Zeuxis: photo manipulation for Claude Code",
+  "owner": { "name": "Anurag Raut" },
+  "plugins": [
+    { "name": "zeuxis", "source": "./", "description": "Composite posters from real photos, with editable layers and no image generation." }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+evals/results/
+.DS_Store
+tests/known_faults/
+tests/paths/

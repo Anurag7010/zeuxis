@@ -1,0 +1,52 @@
+{
+ "full render, as version 1 was used": {
+  "caught": 1,
+  "faults": 29,
+  "false_alarms": 2,
+  "clean": 14,
+  "caught_ids": [
+   "frame_sharper_than_face"
+  ],
+  "false_alarm_ids": [
+   "frame_corner_tr",
+   "frame_corner_tl"
+  ]
+ },
+ "crop by crop": {
+  "caught": 3,
+  "faults": 29,
+  "false_alarms": 24,
+  "clean": 24,
+  "caught_ids": [
+   "angel_dress_facets",
+   "yamal_crown_steps",
+   "trumpet_cloud_lozenge"
+  ],
+  "false_alarm_ids": [
+   "frame_left",
+   "frame_corner_tr",
+   "frame_corner_tl",
+   "mbappe_face",
+   "mbappe_hairline",
+   "yamal_smile",
+   "yamal_ear",
+   "barca_crest",
+   "madrid_stripes",
+   "madrid_shoulder",
+   "neptune_body",
+   "neptune_arm",
+   "cloud_bank_left",
+   "date_line",
+   "src_angel",
+   "src_blue",
+   "src_neptune",
+   "src_cloud",
+   "src_cloud_top",
+   "src_frame",
+   "src_yamal_hair",
+   "src_mbappe_hand",
+   "new_yamal_head",
+   "src_stadium"
+  ]
+ }
+}

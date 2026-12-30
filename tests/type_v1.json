@@ -1,0 +1,118 @@
+{
+ "canvas": [
+  2400,
+  3000
+ ],
+ "words": [
+  "El Clásico",
+  "EL",
+  "CLÁSICO",
+  "Santiago Bernabéu",
+  "8/9 May 2027",
+  "Futbol Club Barcelona & Real Madrid Club de Fútbol"
+ ],
+ "type": [
+  {
+   "name": "EL",
+   "text": "EL",
+   "file": "fonts/BodoniModa.ttf",
+   "axes": {
+    "opsz": 30,
+    "wght": 500
+   },
+   "size": 254,
+   "at": [
+    1200,
+    2320
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  },
+  {
+   "name": "CLÁSICO",
+   "text": "CLÁSICO",
+   "file": "fonts/BodoniModa.ttf",
+   "axes": {
+    "opsz": 30,
+    "wght": 500
+   },
+   "size": 272,
+   "at": [
+    1200,
+    2592
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  },
+  {
+   "name": "Venue",
+   "text": "Santiago Bernabéu",
+   "file": "fonts/BodoniModa-Italic.ttf",
+   "axes": {
+    "opsz": 18,
+    "wght": 560
+   },
+   "size": 60,
+   "at": [
+    1200,
+    2092
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  },
+  {
+   "name": "Date",
+   "text": "8/9 May 2027",
+   "file": "fonts/BodoniModa-Italic.ttf",
+   "axes": {
+    "opsz": 18,
+    "wght": 560
+   },
+   "size": 56,
+   "at": [
+    1200,
+    2668
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  },
+  {
+   "name": "Clubs, top",
+   "text": "Futbol Club Barcelona & Real Madrid Club de Fútbol",
+   "file": "fonts/BodoniModa-Italic.ttf",
+   "axes": {
+    "opsz": 18,
+    "wght": 560
+   },
+   "size": 44,
+   "at": [
+    1200,
+    92
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  },
+  {
+   "name": "Clubs, bottom",
+   "text": "Futbol Club Barcelona & Real Madrid Club de Fútbol",
+   "file": "fonts/BodoniModa-Italic.ttf",
+   "axes": {
+    "opsz": 18,
+    "wght": 560
+   },
+   "size": 44,
+   "at": [
+    1200,
+    2940
+   ],
+   "color": "#f6ead0",
+   "z": 900,
+   "font": "Bodoni Moda"
+  }
+ ]
+}

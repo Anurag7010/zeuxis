@@ -1,0 +1,24 @@
+# Lessons (each paid for once)
+
+- Light made from an estimated outline looks like a sticker. Light from form.
+- The light table slipped a little in each of twelve rounds and nobody saw it. `drift.py` after every render.
+- "Less light on the faces" also shrank the lamp. One dial per thing the user can name.
+- The burst "lit nothing" until one light field ran over the whole scene. Build that first, weak.
+- An automatic matte lost half an arm and a cloak; a hand-drawn polygon trimmed curls into a helmet. Trace roughly, let the photo find the edge.
+- Colour divided by a softened alpha leaves a pale line round everything.
+- Clouds over a frame hide its shape: pass behind the rim, cross it in two to four places.
+- The same cloud twice is seen at once, even flipped. Twenty clouds, not five.
+- A frame made by mirroring one corner shows it at the centre line. Put another real piece there.
+- Sharp frame, soft faces: the eye goes to the frame. Soften the frame.
+- A check that always fails on ornament teaches you to ignore it. Compare with the source instead.
+- The depth model on Apple silicon: CPU, not CoreML. Four minutes against sixteen seconds.
+- Many free "smoke" pictures on Commons carry a photographer's mark. The search leaves them out; so do you.
+- Commons search is often overloaded. `category:NAME` is not.
+- A player's training photo can hide a club's kit from another season or another team. Look at the crest before using it.
+- Art directors like a hot edge on faces; the user did not. Soft and thin.
+- A gold wreath in the centre was "too much". The light was already the centre.
+- Painted figures fly into the picture, never out of it, and are clothed.
+- A cutout clean over carving showed flecks when it was flipped onto open sky.
+- A layer 15 % weaker made the picture 2 to 7 % dimmer. Measure the picture.
+- The preview was right and the file was wrong: a ghosted word, moved 8 px. The average difference was under 1. `build` now looks for the worst spot.
+- Straight letters lose their identity when a cloud covers the foot: L becomes I.

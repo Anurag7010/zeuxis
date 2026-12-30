@@ -1,0 +1,11 @@
+{
+  "name": "zeuxis",
+  "displayName": "Zeuxis",
+  "version": "2.0.0",
+  "description": "Photo manipulation for Claude Code. Composite posters from real photos, with editable layers and no image generation.",
+  "author": { "name": "Anurag Raut", "url": "https://github.com/Anurag7010" },
+  "homepage": "https://github.com/Anurag7010/zeuxis",
+  "repository": "https://github.com/Anurag7010/zeuxis",
+  "license": "MIT",
+  "keywords": ["photo-manipulation", "compositing", "poster-design", "photomontage", "photoshop-alternative", "photocraft"]
+}
