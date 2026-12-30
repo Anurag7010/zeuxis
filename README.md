@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".claude-plugin/icon.png" alt="Zeuxis logo" width="96">
+<img src=".claude-plugin/icon.png" alt="Zeuxis logo" width="120">
 
 # Zeuxis
 
